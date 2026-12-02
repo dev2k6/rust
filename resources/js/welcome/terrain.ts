@@ -28,8 +28,6 @@ export async function renderTerrain(canvas: HTMLCanvasElement): Promise<() => vo
         const time = clock(gpu);
 
         frameLoop(gpu, (frame) => {
-            if (output.size[0] === 0 || output.size[1] === 0) return;
-
             terrain.set({
                 params: {
                     resolution: output.size,
